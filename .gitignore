@@ -1,0 +1,40 @@
+# Unreal Engine generated files
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+/Build/*/FileOpenOrder/
+/Content/Developers/
+/Content/Collections/
+
+# IDE and local workspace files
+.vs/
+.idea/
+.vscode/
+*.sln
+*.slnx
+*.suo
+*.user
+*.VC.db
+*.VC.opendb
+*.code-workspace
+*.xcodeproj/
+*.xcworkspace/
+.DS_Store
+Thumbs.db
+
+# Local exports, credentials and debugging files
+/output/
+/Config/DefaultCrypto.ini
+/Config/DefaultEncryption.ini
+.env
+.env.*
+*.pfx
+*.pem
+*.key
+*.keystore
+*.log
+*.dmp
+*.pdb
+*.zip
+*.bundle

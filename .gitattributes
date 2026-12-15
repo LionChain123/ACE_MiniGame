@@ -1,0 +1,16 @@
+* text=auto
+# Store content as ordinary Git blobs, including on PCs with global LFS rules.
+*.uasset binary -filter
+*.umap binary -filter
+*.ubulk binary -filter
+*.uexp binary -filter
+*.png binary -filter
+*.jpg binary -filter
+*.wav binary -filter
+*.fbx binary -filter
+*.md text eol=lf
+*.uproject text eol=lf
+*.ini text eol=lf
+*.cpp text eol=lf
+*.h text eol=lf
+*.cs text eol=lf
